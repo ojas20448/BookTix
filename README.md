@@ -273,18 +273,7 @@ Future enhancements:
 
 MIT License - see LICENSE file for details
 
-## Contributing
 
-Contributions welcome! Please open an issue or PR.
 
-## Support
 
-For issues or questions:
-- Open a GitHub issue
-- Email: support@yourplatform.com
-- Discord: [Your Discord Link]
-
----
-
-Built with ❤️ using Solidity, Hardhat, and OpenZeppelin
 #
