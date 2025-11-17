@@ -287,5 +287,4 @@ For issues or questions:
 ---
 
 Built with ❤️ using Solidity, Hardhat, and OpenZeppelin
-#   B o o k T i x  
- 
+#
